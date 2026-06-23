@@ -1,5 +1,7 @@
 # labor-cost-calculator
 
+[![CI](https://github.com/keitashimoda24-maker/labor-cost-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/keitashimoda24-maker/labor-cost-calculator/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+
 A monthly **labour-cost calculator** (Japanese labour-law style) with a twist that's really
 about testing discipline: **two fully independent implementations are cross-checked against each
 other on 23 boundary cases**. When money is on the line, "it passes my tests" isn't enough — so a
